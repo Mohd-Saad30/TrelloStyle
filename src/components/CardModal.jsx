@@ -908,15 +908,15 @@ export default function CardModal({ card, list, board }) {
                             type="button"
                             title={c.name}
                             onClick={() => {
-                              updateCard(card.id, { coverColor: c.hex })
+                              updateCard(card.id, { coverColor: c.hex || c.bg || '' })
                               setActivePopover(null)
                             }}
                             className={`h-7 rounded-[4px] border text-[11px] font-medium cursor-pointer ${
-                              card.coverColor === c.hex
+                              card.coverColor === (c.hex || c.bg || '')
                                 ? 'ring-2 ring-[#0C66E4] ring-offset-1'
                                 : 'border-[#DCDFE4]'
                             }`}
-                            style={{ backgroundColor: c.hex || '#F1F2F4' }}
+                            style={{ backgroundColor: c.hex || c.bg || '#F1F2F4' }}
                           >
                             {!c.hex && 'None'}
                           </button>

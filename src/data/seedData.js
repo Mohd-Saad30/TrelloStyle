@@ -70,14 +70,14 @@ export const LABEL_PALETTE = [
 ]
 
 export const COVER_COLORS = [
-  { id: 'none',   name: 'None',   bg: null },
-  { id: 'blue',   name: 'Blue',   bg: '#0C66E4' },
-  { id: 'green',  name: 'Green',  bg: '#16A34A' },
-  { id: 'yellow', name: 'Yellow', bg: '#CA8A04' },
-  { id: 'orange', name: 'Orange', bg: '#EA580C' },
-  { id: 'red',    name: 'Red',    bg: '#DC2626' },
-  { id: 'purple', name: 'Purple', bg: '#7C3AED' },
-  { id: 'teal',   name: 'Teal',   bg: '#0D9488' },
+  { id: 'none',   name: 'None',   hex: '',      bg: null },
+  { id: 'blue',   name: 'Blue',   hex: '#0C66E4', bg: '#0C66E4' },
+  { id: 'green',  name: 'Green',  hex: '#16A34A', bg: '#16A34A' },
+  { id: 'yellow', name: 'Yellow', hex: '#CA8A04', bg: '#CA8A04' },
+  { id: 'orange', name: 'Orange', hex: '#EA580C', bg: '#EA580C' },
+  { id: 'red',    name: 'Red',    hex: '#DC2626', bg: '#DC2626' },
+  { id: 'purple', name: 'Purple', hex: '#7C3AED', bg: '#7C3AED' },
+  { id: 'teal',   name: 'Teal',   hex: '#0D9488', bg: '#0D9488' },
 ]
 
 export const CARD_STATUSES = [

@@ -83,6 +83,11 @@ export default function BoardSummaryModal({ board, cachedResult, onCacheResult, 
 
         const data = await res.json().catch(() => null)
         if (!res.ok) {
+          if (res.status === 404 && !API_BASE) {
+            throw new Error(
+              'Board summary API is not configured. Set VITE_API_BASE_URL to the deployed Server URL and redeploy.',
+            )
+          }
           throw new Error(data?.error || `Server returned ${res.status}`)
         }
         if (!cancelled) {

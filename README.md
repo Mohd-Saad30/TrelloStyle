@@ -1,0 +1,2 @@
+- It is made in Vite React and Express
+- Use Gemini API for summary

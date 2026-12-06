@@ -1,5 +1,6 @@
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Plus, X } from 'lucide-react'
+import { Analytics } from '@vercel/analytics/react'
 import BoardBackground from './components/BoardBackground'
 import BoardHeader from './components/BoardHeader'
 import BoardSummaryModal from './components/BoardSummaryModal'
@@ -428,6 +429,7 @@ export default function App() {
       )}
 
       <ToastBar />
+      <Analytics />
     </div>
   )
 }
